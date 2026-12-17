@@ -1,3 +1,7 @@
+## README PERSONALIZADO
+## fecha 20261217
+
+
 # RutaSur Tracking
 
 API de rastreo de envíos de **RutaSur Courier**, operador logístico de última milla con operación en Lima, Arequipa y Trujillo. Empresa, personas y datos son **ficticios**: es el caso común del curso *DevOps & Project Management Fundamentals* (DMC).
